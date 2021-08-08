@@ -13,23 +13,23 @@
 
 ## 2️⃣ Cache Write Policy 
 🟢 **Write** **through**   
-　 🎈 Update **both** (Cache & DB)   
+　 🏁 Update **both** (Cache & DB)   
 　 🎈 Cache 1st -> DB 2nd -> Response  
 　 🍒 Consistency   
 　 🍂 Latency   
 　 📢 facebook feed , Youtube Comments   
 
 🟢 **Write** **Back**   
-　🎈 Update **Respectively**   
+　🏁 Update **Respectively**   
 　🎈 Cache 1st -> Response -> DB last  
 　🍒 Latency  
 　🍂 Consistency    
 　📢 blog update  
 　
 ## 3️⃣ 다중 서버 환경의 Cache    
-🎈 Write Through : 🍂Lantency 문제 (적합x)          
-🎈 **Write** **Back** : **🍂Consistency**  문제   
-　🔑 All Servers **Cache** **공유등** (해결 가능)  
+　🎈 Write Through : 🍂Lantency 문제 (적합x)          
+　🎈 **Write** **Back** : **🍂Consistency**  문제   
+　　🔑 All Servers **Cache** **공유등** (해결 가능)  
 
 ## 4️⃣ Cache Eviction 
 💡 `Eviction` : `Data 삭제`   
