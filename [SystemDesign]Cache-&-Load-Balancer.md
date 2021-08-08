@@ -75,3 +75,7 @@
 　🍒장점 🍂단점 
 　📢 예제
 　🎈 열거
+
+## #️⃣ 원출저 J2KB 4기-System Design  
+　💡 모모님 명강의
+　[🔗 를 정리한 하얀님 원문](https://hayeon17kim.notion.site/System-Design-Lecture-3-c0e10e8c2fba4592a32824e98a7749a0)
