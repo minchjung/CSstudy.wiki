@@ -56,7 +56,7 @@
 　🏁 **DNS**  
 　🎈 **Server** _like_   
 　⏯️ _**Client**_ `Dest` : `DNS-IP` => _**DNS**_ `Dest` : `RP-IP`  => _**RP**_ `Dest` : `Server-IP` =>  _**Server**_   
-　🍒 Extension , Security  
+　🍒 Scalability  , Security  
 
 ## 6️⃣ 스케줄링 알고리즘 
 💡 `서버 부하의 분산 처리 방식`  
