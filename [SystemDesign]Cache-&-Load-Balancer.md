@@ -27,7 +27,7 @@
 　📢 blog update  
 　
 ## 3️⃣ 다중 서버 환경의 Cache    
-　🎈 Write Through : 🍂Lantency 문제 (적합x)          
+　🎈 Write Through : 🍂Lantency 문제 (적합x)  
 　🎈 **Write** **Back** : **🍂Consistency**  문제   
 　　🔑 All Servers **Cache** **공유등** (해결 가능)  
 
@@ -38,13 +38,12 @@
 >🎈데이터 공간 확보 중요  
 
 🟢 **Least** **Recently** **Used** (LRU)   
+　🏁 _선입 선삭_   
 　🎈 **Queue** _like_  
-　🎈 _선입 선삭_ 
 
 🟢 **Least Frequently Used** (LFU)  
-　💡 `Frequency` : `key`-`val` retrieve 횟수  
-　🎈 `Eviction` 필요시   
-　🎈 `key` 값(=`freq`) 낮은 순으로 삭제
+　🏁 `key` 값(=`freq`) 낮은 순으로 삭제 (Eviction 필요시)  
+　🎈 `Frequency` : `key`-`val` retrieve 횟수  
 
 ## 5️⃣ Load Balancer 
 🟢 **Forward Proxy**  
@@ -73,5 +72,6 @@
 ## #️⃣ Symbol  
 　🏁 대표 or 정의 
 　⏯️ 순서 or 방향 
-　🍒장점 🍂단점 📢 예제
-　
+　🍒장점 🍂단점 
+　📢 예제
+　🎈 열거
