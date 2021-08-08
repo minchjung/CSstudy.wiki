@@ -1,24 +1,24 @@
 
 ## 1️⃣ Cache 사용  
 
-🟢 이유
+🟢 **이유**
 > 🔅 **반복적** 호출시   
 > 🔅 **정적** **자료** 요청시  
 > 🔅 **Heavy** **연산** 필요시     
 
-🟢 사용처
+🟢 **사용처**
 > **🔅프론트** : 인증, 정적 자료 요청시  
 > **🔅백엔드** : 다수    
 > **🔅하드웨어** : CPU Cache [🔗](https://github.com/minchjung/CSstudy/wiki/CH02-%EC%BB%B4%ED%93%A8%ED%84%B0%EC%9D%98-%EA%B5%AC%EC%A1%B0%EC%99%80-%EC%84%B1%EB%8A%A5-%ED%96%A5%EC%83%81#%EC%BA%90%EC%8B%9C-)  
 ## 2️⃣ Cache Write Policy 
-🟢 Write through   
+🟢 **Write** **through**   
 > 🏁 Update **both** (Cache & DB)   
 > ⏯️ Cache 1st -> DB 2nd -> Response  
 > 🍒 Consistency   
 > 🍂 Latency   
 > 📢 facebook feed , Youtube Comments   
 
-🟢 Write Back 
+🟢 **Write** **Back** 
 > 🏁 Update **Respectively**   
 > ⏯️ Cache 1st -> Response -> DB last  
 > 🍒 Latency  
@@ -34,23 +34,23 @@
 > 🔅대부분 메모리 저장 (for 속도)  
 > 🔅데이터 공간 확보 중요  
 
-🟢 Least Recently Used (LRU)  
+🟢 **Least** **Recently** **Used** (LRU)  
 >  🔅 **Queue** _like_  
 >  🔅 _선입 선삭_ 
 
-🟢 Least Frequently Used (LFU)  
+🟢 **Least Frequently Used** (LFU)  
 > 💡 `Frequency` : `key`-`val` retrieve 횟수  
 > 🔅 `Eviction` 필요시   
 > 🔅 `key` 값(=`freq`) 낮은 순으로 삭제
 
 ## 5️⃣ Load Balancer 
-🟢 Forward Proxy 
+🟢 **Forward Proxy**
 > 🏁 **VPN**  
 > 🔅 **Client** _like_   
 > ⏯️ _**Client**_ `Source-IP1` => _**FP**_  `Source-IP2` => _**Server**_   
 > 🍒 Minimize web environment   
 
-🟢 Reverse Proxy 
+🟢 **Reverse Proxy**
 > 🏁 **DNS**  
 > 🔅 **Server** _like_   
 > ⏯️ _**Client**_ `Dest-DNS IP` => _**DNS**_ `Dest-RP IP`  => _**RP**_ `Dest-Server IP` =>  _**Server**_   
@@ -58,11 +58,11 @@
 
 ## 6️⃣ 스케줄링 알고리즘 
 💡 서버 부하의 분산 처리 방식  
-🟢 Round Robin 
+🟢 **Round Robin**
 > 🏁 `Req`순차적 분배   
 > 🍒 서버 추가, 삭제 용이
 
-🟢 Weighted Round Robin 
+🟢 **Weighted Round Robin** 
 > 🏁 `Req` 가중치 적용 분배    
 > 🍒 효율성  
 
