@@ -33,7 +33,7 @@
 
 ## 4️⃣ Cache Eviction 
 💡 `Eviction` : `Data 삭제`   
-> 💡 `Cache Server Memory issue`  
+>🎈 `Cache Server Memory issue`  
 >🎈대부분 메모리 저장 (for 속도)  
 >🎈데이터 공간 확보 중요  
 
