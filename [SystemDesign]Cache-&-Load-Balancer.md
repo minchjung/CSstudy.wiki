@@ -50,7 +50,7 @@
 🟢 **Forward Proxy**  
 　🎈 **VPN**  
 　🎈 **Client** _like_   
-　⏯️ _**Client**_ `Source-IP1` => _**FP**_  `Source-IP2` => _**Server**_   
+　⏯️ _**Client**_ `Source-Client IP` => _**FP**_  `Source-FP IP` => _**Server**_   
 　🍒 Minimize web environment   
 
 🟢 **Reverse Proxy**  
