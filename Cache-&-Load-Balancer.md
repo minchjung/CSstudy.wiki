@@ -1,4 +1,4 @@
-# System Design II 
+
 
 ## 1️⃣ Cache 사용
 ### 🟢 이유
