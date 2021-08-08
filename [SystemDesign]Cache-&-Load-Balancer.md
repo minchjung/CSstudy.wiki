@@ -70,3 +70,8 @@
 　🍒 효율성  
 
 [🔗 CPU 스케쥴링 알고리즘 ](https://github.com/minchjung/CSstudy/wiki/CH04.-CPU-%EC%8A%A4%EC%BC%80%EC%A5%B4%EB%A7%81)  
+### What the Symbol Represents 
+#### 🏁 대표 or 정의 
+#### ⏯️ 순서 or 방향 
+#### 🍒장점 🍂단점 📢 예제
+　
