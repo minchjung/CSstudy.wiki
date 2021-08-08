@@ -29,7 +29,7 @@
 ## 3️⃣ 다중 서버 환경의 Cache    
 　🅰️ Write Through : 🍂Lantency 문제 (적합x)  
 　🅱️ **Write** **Back** : **🍂Consistency**  문제   
-　　🔑 All Servers **Cache** **공유등** (해결 가능)  
+　　　👉 All Servers **Cache** **공유**등으로 (해결 가능)  
 
 ## 4️⃣ Cache Eviction 
 💡 `Eviction` : `Data 삭제`   
