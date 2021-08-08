@@ -50,13 +50,13 @@
 🟢 **Forward Proxy**  
 　🎈 **VPN**  
 　🎈 **Client** _like_   
-　⏯️ _**Client**_ `Source`: `Clent-IP` => _**FP**_  `Source`: `FP-IP` => _**Server**_   
+　⏯️ _**Client**_ `Source` : `Clent-IP` => _**FP**_  `Source` : `FP-IP` => _**Server**_   
 　🍒 Minimize web environment   
 
 🟢 **Reverse Proxy**  
 　🎈 **DNS**  
 　🎈 **Server** _like_   
-　⏯️ _**Client**_ `Dest` : `DNS-IP` => _**DNS**_ `Dest`:`RP-IP`  => _**RP**_ `Dest`:`Server-IP` =>  _**Server**_   
+　⏯️ _**Client**_ `Dest` : `DNS-IP` => _**DNS**_ `Dest` : `RP-IP`  => _**RP**_ `Dest` : `Server-IP` =>  _**Server**_   
 　🍒 Extension , Security  
 
 ## 6️⃣ 스케줄링 알고리즘 
