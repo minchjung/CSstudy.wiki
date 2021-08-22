@@ -4,6 +4,5 @@
 ####  [CH03. 프로세스 와 스레드(1) ](https://github.com/minchjung/termsStudy/wiki/CH03.-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4%EC%99%80-%EC%8A%A4%EB%A0%88%EB%93%9C)  
 ####  [CH03. 프로세스 와 스레드(2) ](https://github.com/minchjung/termsStudy/wiki/CH03.-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4%EC%99%80-%EC%8A%A4%EB%A0%88%EB%93%9C-(2))  
 ####  [CH04. CPU 스케줄링 ](https://github.com/minchjung/CSstudy/wiki/CH04.-CPU-%EC%8A%A4%EC%BC%80%EC%A5%B4%EB%A7%81)  
-####  [CH05. 프로세스 동기화 ](https://github.com/minchjung/CSstudy/wiki/CH05.-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4-%EB%8F%99%EA%B8%B0%ED%99%94)   
-####  [CH05. 프로세스 동기화2 추가](https://github.com/minchjung/CSstudy/wiki/CH5-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4-%EB%8F%99%EA%B8%B0%ED%99%942)  
-####  [CH06. 교착 상태 ](https://github.com/minchjung/CSstudy/wiki/CH6.-%EA%B5%90%EC%B0%A9-%EC%83%81%ED%83%9C)
+####  [CH05. 프로세스 동기화 ](https://github.com/minchjung/CSstudy/wiki/CH05.-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4-%EB%8F%99%EA%B8%B0%ED%99%94)  
+####  [CH06. 교착 상태 ](https://github.com/minchjung/CSstudy/wiki/CH6.-%EA%B5%90%EC%B0%A9-%EC%83%81%ED%83%9C)  
