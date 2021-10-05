@@ -21,4 +21,9 @@ dotenv 모듈을 활용해 linux OS 전체 환경변수 설정이 영구적으�
 
 ### .gitignore 
 `.env` <-추가 필수  
-``
+### 환경변수 목록 example 
+```js
+DATABASE_PASSWORD = 
+API KEY =   
+MYSQL PASSWORD =  
+```
