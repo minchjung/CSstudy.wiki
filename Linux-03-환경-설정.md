@@ -19,11 +19,11 @@ require("dotenv").config();
 그 전에 `.env` 텍스트 편집기로 열어 변수명 = 값 설정 해주고    
 dotenv 모듈을 활용해 linux OS 전체 환경변수 설정이 영구적으로 가능  
 
-### .gitignore 
-`.env` <-추가 필수  
 ### 환경변수 목록 example 
 ```js
 DATABASE_PASSWORD = 
 API KEY =   
 MYSQL PASSWORD =  
 ```
+### .gitignore 
+`.env` <-추가 필수  
