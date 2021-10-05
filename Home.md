@@ -11,3 +11,4 @@
 #### [1. 설치 및 재설치 주의 사항]()
 #### [2. 권한 설정](https://github.com/minchjung/CSstudy/wiki/Linux-02.-%EA%B6%8C%ED%95%9C-%EC%84%A4%EC%A0%95) 
 #### [3. 환경 변수]() 
+#### [etc. 기타]()
